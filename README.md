@@ -76,8 +76,3 @@ Install through the Arduino Library Manager:
 - The chassis has not been tested on a standard indoor obstacle course.
 - The user study (n = 53) was a pre-development survey about the idea, not a trial of the finished robot.
 
-## Author
-
-**Aunjolee Nusrath Anu**, Department of Computer Science and Engineering, University of Asia Pacific.
-
-Supervisor: Dr. Nazmun Nahid, University of Asia Pacific.
